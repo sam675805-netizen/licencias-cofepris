@@ -1,0 +1,43 @@
+﻿MATRIZ DE PERMISOS POR TIPO DE NEGOCIO (DEMO - DATOS FICTICIOS)
+Version 2 (corrige costos). 04/10/2026. Complementa la Guia COFEPRIS y la Guia de licencias municipales. Municipio desconocido: [MUNICIPIO]. Todo [VERIFICAR] antes de usar. No se contacto a autoridades.
+Columnas: federal salud | estatal/municipal | otros | responsable.
+
+
+1. LABORATORIO CLINICO
+- Federal: aviso de funcionamiento y responsable sanitario de servicios de salud (COFEPRIS-05-036) via DIGIPRIS; sin costo segun ficha. [VERIFICAR giro en el Instructivo]
+- Local: licencia de funcionamiento, uso de suelo, proteccion civil. En el ejemplo Oaxaca de Juarez el SARE no lista laboratorio clinico. 
+- Otros: manejo de RPBI (NOM-087), calibracion de equipo, aviso de la NOM aplicable [VERIFICAR].
+- Responsable: responsable sanitario con perfil de la norma [VERIFICAR].
+2. FARMACIA
+- Federal: sin controlados, aviso 05-006; con controlados, licencia 05-001-G (LFD: farmacia o botica $2,065.44 y drogueria $6,499.53, texto 2025; fichas antiguas muestran $3,704.63 (drogueria, desactualizada) y $1,990 (farmacia, ano anterior); vigente por ley $2,065.44, VERIFICAR monto 2026).
+- Local: licencia de funcionamiento; el SARE de Oaxaca de Juarez lista farmacia sin minisuper tipo A (horario ordinario). Proteccion civil.
+- Otros: libros de control de medicamentos si aplica [VERIFICAR].
+- Responsable: responsable sanitario obligatorio (LGS art. 259).
+3. CONSULTORIO
+- Federal: aviso 05-036; si hay cirugia u obstetricia, licencia (LFD $29,896.54).
+- Local: licencia de funcionamiento; SARE Oaxaca de Juarez lista consultorio de psicologia. Medico general: verificar.
+- Otros: RPBI si genera; expediente clinico (NOM-004, ya revisada).
+- Responsable: medico con cedula; responsable sanitario.
+4. ESTETICA / SALON DE BELLEZA
+- Federal: no se encontro aviso federal especifico. [VERIFICAR con salud estatal o municipio]
+- Local: licencia de funcionamiento, uso de suelo, proteccion civil; control sanitario local posible.
+- Otros: manejo de quimicos, residuos punzocortantes si hay [VERIFICAR].
+- Responsable: propietario; sin responsable sanitario federal identificado.
+5. ABARROTES
+- Federal: aviso 05-018 (productos y servicios, alimentos y bebidas).
+- Local: licencia; SARE Oaxaca de Juarez lista abarrotes (varias variantes). Alcohol: licencia aparte [VERIFICAR].
+- Otros: RFC, IMSS si hay empleados.
+- Responsable: propietario o representante.
+6. CAFETERIA
+- Federal: aviso 05-018.
+- Local: licencia; con cocina puede salir del bajo riesgo. Proteccion civil, gas, extintores. Alcohol: licencia aparte. Musica o anuncios: permisos locales.
+- Otros: capacitacion en higiene de alimentos [BP].
+- Responsable: propietario.
+7. DISTRIBUIDORA (medicamentos o dispositivos medicos)
+- Federal: aviso 05-006 (distribucion sin controlados); con controlados o biologicos licencia 05-001-E (LFD almacen $53,128.44). Registro sanitario de cada producto es del fabricante/titular, no de la distribuidora [VERIFICAR].
+- Local: licencia; bodega y uso de suelo. SARE Oaxaca de Juarez lista al por mayor de mobiliario, equipo e instrumental medico y de laboratorio.
+- Otros: transporte, cadena de frio [VERIFICAR].
+- Responsable: responsable sanitario obligatorio.
+
+
+CHECKLIST COMUN: uso de suelo -> RFC -> aviso/licencia salud -> proteccion civil -> licencia municipal -> anuncio -> IMSS -> refrendo anual.

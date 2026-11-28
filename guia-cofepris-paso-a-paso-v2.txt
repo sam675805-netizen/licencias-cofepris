@@ -1,0 +1,75 @@
+﻿GUIA PASO A PASO: PERMISOS COFEPRIS PARA NEGOCIOS (DEMO - DATOS FICTICIOS)
+Version 2 (corrige costos; reemplaza v1). Elaborada el 04/10/2026 con fuentes oficiales. Material de apoyo, no asesoria legal. No se contacto a ninguna autoridad ni se pago nada.
+Leyenda: [REQ] requisito legal con fuente. [BP] buena practica, no obligatoria. [VERIFICAR] dato que debe confirmarse en el portal oficial o con el responsable/abogado antes de usarlo.
+
+
+1. LO PRIMERO: AVISO O LICENCIA
+La Ley General de Salud (LGS, DOF 15-01-2026, diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf) separa dos cosas:
+- AVISO DE FUNCIONAMIENTO: se avisa a la autoridad; no se espera resolucion. LGS art. 200 Bis: para establecimientos que no requieren autorizacion, se presenta ante la Secretaria de Salud o los gobiernos estatales cuando menos 30 dias ANTES de iniciar operaciones. [REQ]
+- LICENCIA SANITARIA: autorizacion previa. LGS art. 258: solo para ciertos establecimientos (fracciones I, II, IV y XI del art. 257 y los que procesen medicamentos/estupefacientes del art. 198 fr. I); el resto solo aviso. [REQ] Es por tiempo indeterminado (LGS art. 370). [REQ]
+- RESPONSABLE SANITARIO: art. 259 LGS. Lo nombra el establecimiento y debe tener el titulo/perfil que marque la norma de su giro. Es una persona real con firma: lo que el negocio NO puede inventar ni suplir. [REQ] [VERIFICAR el perfil exigido por giro]
+
+
+2. TABLA RAPIDA POR GIRO (tramite federal COFEPRIS)
+Pagina oficial: https://www.gob.mx/cofepris/acciones-y-programas/aviso-de-funcionamiento-de-responsable-sanitario-y-de-modificacion-o-baja (actualizada 29/04/2026)
+- Consultorio medico / servicios de salud sin cirugia: COFEPRIS-05-036 (aviso de funcionamiento y responsable sanitario, servicios de salud). Sin costo, en linea. Si hay actos quirurgicos u obstetricos: LICENCIA sanitaria (LFD art. 195 fr. IV: $29,896.54, verificar). [VERIFICAR giro exacto en el Instructivo]
+- Laboratorio clinico: el Instructivo lo incluye entre los servicios de salud (aviso 05-036). [VERIFICAR con el Instructivo y la NOM aplicable]
+- Farmacia o botica SIN medicamentos controlados: COFEPRIS-05-006 (modalidad D segun la guia de la carpeta 09; VERIFICAR) (aviso de funcionamiento y responsable sanitario, insumos para la salud). Sin costo, en linea.
+- Farmacia / botica / drogueria CON medicamentos controlados (modalidad -G): LICENCIA COFEPRIS-05-001-G. Con cobro (ver seccion 4).
+- Distribuidora de medicamentos o dispositivos medicos (almacen/distribucion): COFEPRIS-05-006 (modalidad B, no controlados, segun la guia de la carpeta 09; VERIFICAR) para insumos sin controlados. Si maneja controlados o biologicos: licencia 05-001-E. [VERIFICAR modalidad]
+- Cafeteria, abarrotes, alimentos y bebidas: COFEPRIS-05-018 (aviso de funcionamiento de productos y servicios; LGS art. 194 fr. I). Sin costo, en linea. Su acuerdo del 04/07/2025 exige el formato en linea.
+- Estetica / salon de belleza: NO encontre un aviso federal especifico para salones. Tratar como control sanitario ESTATAL o MUNICIPAL. [VERIFICAR con la Secretaria de Salud estatal o el municipio]
+Aclaracion: COFEPRIS-05-023 es de plaguicidas, no aplica a estos giros.
+
+
+3. PASO A PASO: AVISO DE FUNCIONAMIENTO (05-006, 05-018, 05-036)
+Plataforma: DIGIPRIS https://digipris.cofepris.gob.mx/ (registro: https://digipris.cofepris.gob.mx/registro). Manual y video: https://www.gob.mx/cofepris/documentos/digipris-tramites-autogestivos?state=published
+Paso 1. Definir giro y clave SCIAN con el Instructivo de aviso: https://www.gob.mx/cms/uploads/attachment/file/348567/Instructivo_Aviso_Funcionamiento.pdf
+Paso 2. Juntar documentos (fichas oficiales): identificacion oficial del propietario o representante legal; acta constitutiva y poder notarial si es persona moral. Datos del establecimiento y del responsable sanitario (LGS art. 200 Bis fr. I a VI). [REQ]
+Paso 3. Crear cuenta en DIGIPRIS (persona fisica con RFC/e.firma; moral con e.firma). [VERIFICAR requisitos de la cuenta en el manual]
+Paso 4. Capturar el formato en linea del tramite y subir los archivos.
+Paso 5. Firmar electronicamente y descargar el acuse. El acuse ES el comprobante. Guardarlo en el expediente del negocio.
+Paso 6. Si cambia domicilio, giro, razon social o responsable: aviso de modificacion (05-007 para insumos; la ficha de productos y servicios incluye modificacion o baja). Al cerrar: aviso de baja.
+Plazos: la ficha dice vigencia "No aplica" y tiempo de respuesta "No aplica" (tramite autogestivo, sin resolucion). Presentarlo 30 dias antes de abrir (art. 200 Bis). Costo: gratuito segun las fichas. [VERIFICAR vigente en DIGIPRIS]
+Ejemplo estatal Oaxaca (misma regla federal, mismo tramite en linea): ficha SALUD-2023-2007-008-A, aviso de servicios de salud, costo gratuito, via DIGIPRIS. https://www.oaxaca.gob.mx/custom-post/generadordompdf2.php/?id=93563 (generada 12/02/2026)
+
+
+4. PASO A PASO: LICENCIA SANITARIA (ej. farmacia con controlados, 05-001-G)
+Instructivo de modalidades: https://www.gob.mx/cms/uploads/attachment/file/1047790/Instructivo_Autorizaciones__Certificados_y_Visitas.pdf
+Ficha: https://catalogonacional.gob.mx/FichasPdf/Tr%C3%A1mite_12634_Homoclave_COFEPRIS-05-001-G.pdf
+Paso 1. Confirmar modalidad (A a H) en el Instructivo.
+Paso 2. Requisitos: acta constitutiva o poder (persona moral), RFC, identificacion oficial, comprobante de pago, formato FF-COFEPRIS-01.
+Paso 3. Generar hoja de ayuda de pago y pagar en banco. Cuotas LFD art. 195 fr. III (LFD ultima reforma DOF 07-11-2025): fabrica o laboratorio (de medicamentos) $164,122.92; almacen de deposito y distribucion $53,128.44; farmacia o botica $2,065.44; drogueria $6,499.53. Fr. IV: cirugia/obstetricia $29,896.54; hemodialisis $29,174.69. 
+CONCILIACION DE COSTOS 05-001-G (revisada 04/10/2026):
+- $3,704.63 = PDF antiguo de catalogonacional.gob.mx para la modalidad DROGUERIA (inciso d). Cifra desactualizada; en la LFD texto 2025 drogueria es $6,499.53. No usar para farmacia.
+- $1,990.00 = ficha en linea de catalogonacional.gob.mx para modalidad FARMACIA (art. 195 fr. III inciso c). Cifra de un ano anterior.
+- $2,065.44 = LFD (ultima reforma DOF 07-11-2025), art. 195 fr. III inc. c, farmacia o botica. Coincide con portales estatales que publican $2,065 (Coahuila, SLP "Costo 2025").
+VIGENTE: la ley manda; usar $2,065.44 como referencia para farmacia/botica. Las cuotas se actualizan cada ano (anexo de cuotas SHCP/DOF): [VERIFICAR monto 2026 exacto] y pagar SIEMPRE con la hoja de ayuda de pago generada por COFEPRIS.
+Paso 4. Pedir cita (portal gob.mx/cofepris o 800 033 5050 segun la ficha). [VERIFICAR]
+Paso 5. Presentar el tramite con cita; recibir comprobante sellado.
+Paso 6. Responder prevenciones: COFEPRIS tiene 20 dias habiles para prevenir y el usuario 10 dias habiles para responder (segun ficha).
+Paso 7. Resolucion: 60 dias habiles; afirmativa ficta segun la ficha. Recoger la licencia. Vigencia indeterminada.
+Fundamento citado en la ficha: Reglamento de Insumos art. 162, LGS art. 258.
+
+
+5. ERRORES FRECUENTES
+- Abrir sin presentar el aviso (debe ir 30 dias antes) [REQ].
+- Elegir mal la clave/modalidad (05-006 vs 05-001-G) por no revisar si se venden controlados.
+- Responsable sanitario que no cumple perfil o no esta en el establecimiento.
+- Capturar mal el SCIAN o el domicilio y no hacer el aviso de modificacion cuando cambia algo.
+- Pagar con una hoja de ayuda vieja.
+- No guardar el acuse.
+- Dar por hecho que un tramite estatal sustituye al federal (o al reves): confirmar quien recibe el aviso en su estado.
+
+
+6. QUE SOLO PUEDE HACER EL RESPONSABLE O EL ABOGADO
+- Firmar como responsable sanitario y aceptar la responsabilidad del art. 259.
+- Firmar con e.firma y presentar por una persona moral (representante con poder).
+- Decidir si el giro requiere licencia o solo aviso en un caso dudoso.
+- Contestar prevenciones, visitas de verificacion y resoluciones.
+Este material no sustituye a esas personas ni contacta autoridades.
+
+
+7. SIGUIENTES PASOS CON EL CLIENTE
+1) Definir giro y municipio. 2) Revisar clave. 3) Preparar documentos. 4) El responsable presenta en DIGIPRIS. 5) Archivar acuse. 6) Calendario de modificaciones.
+Fuentes: LGS (diputados.gob.mx), LFD (diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf), gob.mx/cofepris, catalogonacional.gob.mx, oaxaca.gob.mx.

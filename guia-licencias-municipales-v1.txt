@@ -1,0 +1,60 @@
+﻿GUIA PASO A PASO: LICENCIA MUNICIPAL DE FUNCIONAMIENTO Y PERMISOS LOCALES (DEMO - DATOS FICTICIOS)
+Version 1. 04/10/2026. Material de apoyo, no asesoria legal. No se contacto a ninguna autoridad ni se pago nada.
+Leyenda: [REQ] requisito con fuente oficial. [BP] buena practica. [VERIFICAR] confirmar en el municipio, Congreso estatal o con el abogado.
+IMPORTANTE: el municipio del cliente no se conoce. Esta guia tiene un flujo GENERICO y una tabla para llenar, y una seccion de EJEMPLO con Oaxaca de Juarez. El ejemplo NO aplica a otro municipio.
+
+
+PARTE A. PARAMETROS (llenar antes de empezar)
+Municipio: [MUNICIPIO]. Estado: [ESTADO]. Direccion que expide licencias: [DIRECCION/VENTANILLA]. Portal de tramites: [URL]. Ley de Ingresos municipal del ano: [URL]. Reglamento de establecimientos: [URL]. Tiene SARE: [SI/NO]. Giro SCIAN: [GIRO].
+Primer paso real: buscar en el portal del municipio "licencia de funcionamiento" y en https://catalogonacional.gob.mx (Catalogo Nacional de Regulaciones, Tramites y Servicios, CONAMER) la ficha de su municipio. [VERIFICAR]
+
+
+PARTE B. FLUJO GENERICO (el orden tipico; cada municipio cambia nombres y costos)
+Paso 1. Ver si el giro es de bajo riesgo y el local mide menos de 100 m2: si el municipio tiene SARE, hay licencia rapida (ver Parte D). Si no, flujo ordinario. [VERIFICAR]
+Paso 2. Constancia o dictamen de USO DE SUELO / compatibilidad urbanistica en la direccion de desarrollo urbano: confirma que el giro esta permitido en ese predio. Pedir antes de firmar el contrato de renta. [BP] [VERIFICAR requisitos]
+Paso 3. Registro fiscal: RFC y constancia de situacion fiscal (SAT, sat.gob.mx); si hay empleados, alta patronal en IMSS. [REQ en general] [VERIFICAR]
+Paso 4. Aviso o licencia COFEPRIS/estatal de salud cuando aplique al giro (ver guia COFEPRIS y la matriz por giro).
+Paso 5. Proteccion civil: visto bueno, dictamen o programa interno segun el tamano y afluencia; revisar extintores, salidas, senalizacion. Lo emite la unidad municipal o la estatal. [VERIFICAR]
+Paso 6. Reunir documentos tipicos: formato de solicitud; identificacion oficial; acta constitutiva y poder (persona moral); comprobante de domicilio y predial vigente; contrato de arrendamiento o comodato; constancia de situacion fiscal; uso de suelo; fotos del local; visto bueno de proteccion civil; permisos sanitarios del giro; carta compromiso. (Lista basada en el SARE de Oaxaca de Juarez, ver Parte D; otros municipios cambian.) [VERIFICAR]
+Paso 7. Pagar derechos en caja o linea segun la Ley de Ingresos municipal. El monto depende del giro y del municipio; no hay costo nacional unico. [VERIFICAR]
+Paso 8. Recibir la licencia o cedula; colocarla visible. Normalmente se refrenda cada ano. [VERIFICAR]
+Paso 9. Anuncios o publicidad exterior: permiso aparte del municipio; para publicidad de productos de salud, permiso sanitario COFEPRIS (LFD art. 195 fr. I).
+Paso 10. Si se venden bebidas alcoholicas: licencia especifica estatal/municipal, normalmente aparte y con requisitos propios. NO se asume permitida. [VERIFICAR]
+Paso 11. Residuos: si hay residuos biologico-infecciosos (consultorio, laboratorio) hay manejo con empresa autorizada; ver NOM-087-SEMARNAT-SSA1-2002. [VERIFICAR vigencia]
+
+
+PARTE C. TIEMPOS Y COSTOS
+No hay plazo ni costo nacional. Ejemplos oficiales: SARE de Oaxaca de Juarez "dura menos de 72 horas" (portal municipal). Proteccion Civil Oaxaca (estatal): constancia de programa interno, 30 dias naturales, vigencia 1 ano, costo 120 UMA (UMA 2026 diaria $117.31, INEGI, vigente desde 01/02/2026; 120 UMA = $14,077.20 por calculo; [VERIFICAR] en la ficha y en el decreto).
+
+
+PARTE D. EJEMPLO OAXACA (solo ilustrativo; Sam no ha indicado su municipio)
+D1. SARE de Oaxaca de Juarez: https://mejoraregulatoria.municipiodeoaxaca.gob.mx/sare/index.html
+- Para empresas de bajo riesgo y menos de 100 m2; menos de 72 horas.
+- Requisitos listados: 1) Formato SARE bajo riesgo; 2) Uso de suelo comercial (se tramita en ventanilla); 3) Carta compromiso; 4) Identificacion oficial vigente; 5) Recibo de predial vigente; 6) Contrato de arrendamiento o comodato; 7) Constancia de Situacion Fiscal; 8) 5 fotografias del local (3 interiores, 2 exteriores).
+- Pasos: llenar formulario, cumplir requisitos, pagar. Donde: planta baja del Palacio Municipal, Plaza de la Danza s/n, Centro, lunes a viernes 9:00 a 16:00 (segun el portal).
+- Giros de bajo riesgo listados en ese portal que tocan nuestros giros: tiendas de abarrotes, ultramarinos y misceláneas; abarrotes, frutas y verduras; comercio de otros alimentos; farmacia sin minisuper tipo A (horario ordinario); consultorio de psicologia; comercio al por mayor de mobiliario, equipo e instrumental medico y de laboratorio. No aparecen en lo que lei: laboratorio clinico, consultorio medico general, estetica, cafeteria con cocina. [VERIFICAR el catalogo completo y su fecha]
+- Costo: el portal no lo muestra; ver Ley de Ingresos del municipio (Congreso de Oaxaca, decreto del ejercicio fiscal vigente). [VERIFICAR]
+D2. Salud estatal (Oaxaca): Secretaria de Salud y Servicios de Salud de Oaxaca, Direccion de Regulacion y Fomento Sanitario, Centro Integral de Servicios, tel (951) 229-0884 segun fichas. Direccion publicada: Colon 628, Centro, Oaxaca de Juarez (portal oaxaca.gob.mx/salud). Fichas: aviso de servicios de salud SALUD-2023-2007-008-A (gratuito, DIGIPRIS); aviso de insumos SALUD-2023-2007-013-A; modificacion o baja SALUD-2023-2007-030-A. Para estetica y giros sin aviso federal: preguntar ahi. [VERIFICAR]
+D3. Proteccion Civil estatal: Coordinacion Estatal de Proteccion Civil y Gestion Integral de Riesgos, constancia del Programa Interno (ficha PROTECCIONCIVIL-2023-10506-009-A, generada 17/02/2026): requisitos incluyen guia del programa, dictamen estructural por DRO, poliza de responsabilidad civil, dictamen electrico, dictamen de gas si aplica, constancias de capacitacion. 30 dias naturales, prevencion 5 dias habiles, vigencia 1 ano, costo 120 UMA segun la ficha. Tel (951) 689-0799. https://www.oaxaca.gob.mx/custom-post/generadordompdf2.php/?id=86076 y https://www.oaxaca.gob.mx/proteccioncivil/tramites-y-servicios/ 
+Nota: si el municipio es otro, el ejemplo solo sirve como modelo de que preguntar.
+
+
+PARTE E. ERRORES FRECUENTES
+- Firmar renta sin ver uso de suelo.
+- Abrir antes de tener licencia (clausura o multa segun el reglamento local) [VERIFICAR].
+- Suponer que SARE cubre salud o alcohol: no lo cubre.
+- Dictamenes electrico/gas caducados.
+- Olvidar el refrendo anual.
+- Anuncio sin permiso.
+- Dejar la licencia a nombre de otra persona o razon social.
+
+
+PARTE F. QUE SOLO PUEDE HACER EL RESPONSABLE O EL ABOGADO
+- Firmar y presentar como propietario o representante legal con poder.
+- DRO o unidad verificadora: dictamenes estructural, electrico y de gas.
+- Responsable sanitario cuando aplique.
+- Recursos o defensa ante clausura, multa o negativa.
+- Confirmar si el giro esta permitido en el reglamento local.
+
+
+Fuentes: portal SARE Oaxaca de Juarez; oaxaca.gob.mx fichas (salud y proteccion civil); INEGI UMA https://www.inegi.org.mx/temas/uma/ ; catalogonacional.gob.mx.
